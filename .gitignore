@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+#coverage and test reports
+.coverage
+coverage.*
+test-report.xml
